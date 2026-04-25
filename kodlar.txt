@@ -1,0 +1,40 @@
+ 
+# ŞANSLI SAYI ÇARPIMI 
+
+
+function sanslisayicarpimi() {
+     var isim = "Talha";
+     var yas = 22;
+     return isim.length * yas;         # TALHA DÜNDAR TARAFINDAN YAZILDI.
+ }
+
+ console.log(sanslisayicarpimi());
+
+
+
+
+
+
+var slogan="yaşasın Türkiye"
+
+
+function b(metin){
+    for (i=0; i<metin.length; i++){
+        alert (metin[i]);
+    }
+
+    alert(metin); }                               # TALHA DÜNDAR TARAFINDAN YAZILDI.
+
+    b(slogan)
+
+
+
+var kelime = "talha dundar";
+    var slogan = ""; 
+    function deneme1(){
+    for (var i = 0; i < kelime.length; i++) {
+        slogan = slogan + kelime[i];                            # TALHA DÜNDAR TARAFINDAN YAZILDI.
+        alert(slogan);       
+    }
+}
+deneme1();
